@@ -53,8 +53,23 @@ nav a {
 
 .right-header {
     display: flex;
+    position: relative;
     align-items: center;
     gap: 20px;
+}
+
+.right-header p {
+    position: absolute;
+    left: 50px;
+    top: -4px;
+    font-size: 10px;
+    padding: 1px 1px 0px 4px;
+    width: 14px;
+    height: 14px;
+    color: white;
+    background-color: red;
+    border: 1 px solid black;
+    border-radius: 50%;
 }
 
 .page-title {
