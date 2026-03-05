@@ -8,13 +8,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./styles.css">
-    <title>Homework#4 Shopping Cart</title>
+    <title>HW4 : Exercise</title>
 </head>
 <body>
     <header>
         <div class="logo">
             <span class="logo-icon"></span>
-            <h2><i class="fa-brands fa-xing" style="color: rgb(99, 230, 190);"></i>JobPasscard</h2>
+            <h2><i class="fa-brands fa-xing" style="color: rgb(99,230,190);"></i>JobPasscard</h2>
         </div>
         <nav>
             <a href="#">ABOUT US</a>
@@ -33,90 +33,88 @@
     </header>
     <main class="container">
         <h1 class="page-title">My Cart</h1>
-        <div class="layout">
-            <div class="cart-section">
-                <div class="item">
+            <div class="layout">
+                <div class="cart-section">
+                    <div class="item">
                         <div class="green-bin">
-                            <img src="./pics/green-bin.svg" alt="trash">
+                            <img src="./pics/green-bin.svg" alt="bin">
                         </div>
-                    <div class="docs-blue">
-                        <i class="fa-regular fa-file-lines"></i>
-                        <div class="card-text">
-                            <h4>Google Docs</h4>
-                            <p>Used for business</p>
+                        <div class="docs-blue">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <div class="card-text">
+                                <h4>Google Docs</h4>
+                                <p>Used for business</p>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <h3>Google Docs</h3>
+                            <div class="dot-row">
+                                <div class="level">
+                                    <div class="dot active"></div>
+                                    <div class="dot"></div>
+                                    <div class="dot"></div>
+                                </div>
+                                <select>
+                                <option>LV 1-3</option>
+                                <option>LV 2-3</option>
+                                <option>LV 3-3</option>
+                            </select>
+                            </div>
+                            <p class="price">THB 150</p>
                         </div>
                     </div>
-                    <div class="item-info">
-                        <h3>Google Docs</h3>
-                        <div class="level-row">
-                            <div class="level">
-                            <div class="dot active"></div>
-                            <div class="dot"></div>
-                            <div class="dot"></div>
+                    <div class="item">
+                        <div class="green-bin">
+                            <img src="pics/green-bin.svg" alt="bin">
                         </div>
-                        <select>
-                            <option>LV 1-3</option>
-                            <option>LV 2-3</option>
-                            <option>LV 3-3</option>
-                        </select>
+                        <div class="docs-slides">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <div class="card-text">
+                                <h4>Google Slides</h4>
+                                <p>Used for business</p>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <h3>Google Slides</h3>
+                            <div class="dot-row">
+                                <div class="level">
+                                    <div class="dot active"></div>
+                                    <div class="dot active"></div>
+                                    <div class="dot active"></div>
+                                </div>
+                                <select>
+                                <option>LV 1/4</option>
+                                <option>LV 2/4</option>
+                                <option>LV 3/4</option>
+                                <option>LV 4/4</option>
+                                </select>
+                            </div>
+                            <p class="price">THB 150</p>
+                        </div>
                     </div>
-                    <p class="price">THB 150</p>
                 </div>
-            </div>
+                <div class="order-info">
+                    <h3>Order Info</h3>
+                    <div class="row">
+                        <span>Subtotal</span>
+                        <span>THB 300</span>
+                    </div>
+                    <div class="promo">
+                        <i class="fa-solid fa-ticket"></i>
+                        <input type="text" placeholder="Promotion code">
+                        <button>APPLY</button>
+                    </div>
+                    <hr>
+                    <div class="total">
+                        <span>Total Payment</span>
+                        <h2>THB 300</h2>
+                    </div>
 
-            <div class="item">
-                    <div class="green-bin">
-                        <img src="./pics/green-bin.svg" alt="trash">
-                    </div>
-                <div class="docs-orange">
-                    <i class="fa-regular fa-file-lines"></i>
-                    <div class="card-text">
-                        <h4>Google Slides</h4>
-                        <p>Used for business</p>
-                    </div>
-                </div>
-                <div class="item-info">
-                    <h3>Google Slides</h3>
-                    <div class="level-row">
-                        <div class="level">
-                        <div class="dot active"></div>
-                        <div class="dot active"></div>
-                        <div class="dot active"></div>
-                    </div>
-                    
-                    <select>
-                        <option>LV 1/4</option>
-                        <option>LV 2/4</option>
-                        <option>LV 3/4</option>
-                        <option>LV 4/4</option>
-                    </select>
-                    </div>
-                    <p class="price">THB 150</p>
+                    <button class="checkout-btn">
+                        LOG IN TO CHECKOUT
+                    </button>
                 </div>
             </div>
-        </div>
-        <div class="order-info">
-            <h3>Order Info</h3>
-            <div class="row">
-                <span>Subtotal</span>
-                <span>THB 300</span>
-            </div>
-            <div class="promo">
-                <i class="fa-solid fa-ticket"></i>
-                <input type="text" placeholder="Promotion code">
-                <button>APPLY</button>
-            </div>
-            <hr>
-            <div class="total">
-                <span>Total Payment</span>
-                <h2>THB 300</h2>
-            </div>
-
-            <button class="checkout-btn">
-                LOG IN TO CHECKOUT
-            </button>
-        </div>
-        </div>
     </main>
 </body>
 </html>
